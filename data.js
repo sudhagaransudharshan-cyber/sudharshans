@@ -18,14 +18,14 @@ const DATA = {
   ],
 
   // type: "web" and/or "system" (used by the filter buttons)
-  projects: [
-    { title: "Personal Portfolio Website", type: ["web"], image: "assets/projects/myportfolio.png",
+ projects: [
+    { title: "Personal Portfolio Website", type: ["web"], image: "https://cdn.jsdelivr.net/gh/sudhagaransudharshan-cyber/sudharshan@main/myportfolio.png",
       text: "This website: a responsive one-page portfolio with animations and project filtering.",
       tags: ["HTML", "CSS", "JavaScript"], github: "" },
-    { title: "UNIDOCS", type: ["web", "system"], image: "assets/projects/unidoc.png",
+    { title: "UNIDOCS", type: ["web", "system"], image: "https://cdn.jsdelivr.net/gh/sudhagaransudharshan-cyber/sudharshan@main/unidoc.png",
       text: "A University Document Management System, my final project.",
       tags: [], github: "" },
-    { title: "Online Food Ordering System", type: ["system"], image: "assets/projects/foodiepoint.png",
+    { title: "Online Food Ordering System", type: ["system"], image: "https://cdn.jsdelivr.net/gh/sudhagaransudharshan-cyber/sudharshan@main/foodiepoint.png",
       text: "An application for browsing a menu and placing food orders.",
       tags: [], github: "" },
     { title: "Login and Dashboard Application", type: ["system"], image: "",
