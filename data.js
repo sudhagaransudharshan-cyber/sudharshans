@@ -28,7 +28,7 @@ const DATA = {
     { title: "Online Food Ordering System", type: ["system"], image: "https://cdn.jsdelivr.net/gh/sudhagaransudharshan-cyber/sudharshans@main/foodiepoint.png",
       text: "An application for browsing a menu and placing food orders.",
       tags: [], github: "" },
-    { title: "Login and Dashboard Application", type: ["system"], image: "",
+    { title: "Login and Dashboard Application", type: ["system"], image: "https://cdn.jsdelivr.net/gh/sudhagaransudharshan-cyber/sudharshans@main/dashboard.jpeg",
       text: "An application with user sign-in and a dashboard view.",
       tags: [], github: "" }
   ],
