@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sudharshan | IT Student and Aspiring Software Engineer</title>
+<meta name="description" content="Portfolio of Sudharshan, an HNDIT IT student and aspiring software engineer.">
+<meta property="og:title" content="Sudharshan | Portfolio">
+<meta property="og:description" content="Building digital experiences, one line of code at a time.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/profile.jpg">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader" aria-hidden="true"><figure><img src="assets/profile.jpg" alt=""><span></span></figure></div>
+<canvas id="particles" aria-hidden="true"></canvas>
+<div id="cursor" aria-hidden="true"></div>
+<div id="progress" aria-hidden="true"></div>
+
+<header>
+  <a class="brand" href="#home">SUDHARSHAN</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+<nav id="nav" aria-label="Main">
+  <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Education</a><a href="#certificates" id="certlink" hidden>Certificates</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+</nav>
+
+<main>
+<section id="home" class="hero">
+  <div class="shot"><img src="assets/profile.jpg" alt="Sudharshan walking along a beach at night in a white shirt" width="1086" height="1448" fetchpriority="high"></div>
+  <p class="name" aria-hidden="true" data-text="SUDHARSHAN"><span>SUDHARSHAN</span></p>
+  <div class="shot front" aria-hidden="true"><img src="assets/profile-cutout.png" alt="" width="1086" height="1448"></div>
+  <ul class="tags3"><li>Software development</li><li>Programming</li><li>Web technologies</li></ul>
+  <div class="pitch">
+    <h1><span>Building Digital Experiences,</span> <span>One Line of Code</span> <span>at a Time.</span></h1>
+    <p class="role" aria-label="IT Student and Aspiring Software Engineer"><span id="typed" aria-hidden="true">IT Student</span><i aria-hidden="true"></i></p>
+    <div class="actions">
+      <a class="btn" href="#projects">View My Projects</a>
+      <a class="btn" href="#contact">Contact Me</a>
+      <a class="btn" id="cv" aria-disabled="true">Download CV (TODO)</a>
+    </div>
+  </div>
+  <p class="year" aria-hidden="true"></p>
+</section>
+
+<section id="about" class="pad">
+  <div class="mark"><span>+01</span><h2>About me</h2><span class="yr"></span></div>
+  <p class="big sharpen">I'm Sudharshan, an enthusiastic IT student passionate about software development, programming, web technologies, and creating innovative digital solutions. My goal is to become a professional Software Engineer and continuously improve my technical skills.</p>
+  <p class="big small sharpen">I enjoy solving problems, learning new technologies and developing software. I have good communication and leadership skills.</p>
+  <div class="arrowrow"><i aria-hidden="true"></i><a class="btn" href="#contact">Start a conversation</a></div>
+</section>
+
+<section id="skills" class="pad">
+  <div class="mark"><span>+02</span><h2>Skills</h2><span class="yr"></span></div>
+  <div class="marquee"><ul id="skilllist"></ul></div>
+</section>
+
+<section id="projects">
+  <div class="pin">
+    <div class="mark"><span>+03</span><h2>Projects</h2><span class="yr"></span></div>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button data-filter="all" aria-pressed="true">All</button>
+      <button data-filter="web" aria-pressed="false">Web</button>
+      <button data-filter="system" aria-pressed="false">Systems</button>
+    </div>
+    <p class="giant" aria-hidden="true">PROJECTS</p>
+    <div id="projectlist"></div>
+  </div>
+</section>
+
+<section id="experience" class="pad">
+  <div class="mark"><span>+04</span><h2>Education</h2><span class="yr"></span></div>
+  <ul class="rows">
+    <li><b>HNDIT</b><div><h3>Higher National Diploma in Information Technology</h3><p>Sri Lanka Institute of Advanced Technological Education (SLIATE)</p></div><em>Currently studying</em></li>
+  </ul>
+</section>
+
+<section id="certificates" class="pad" hidden>
+  <div class="mark"><span></span><h2>Certificates</h2><span class="yr"></span></div>
+  <div id="certlist"></div>
+</section>
+
+<section id="journey" class="pad">
+  <div class="mark"><span>+05</span><h2>My journey</h2><span class="yr"></span></div>
+  <ol class="rows">
+    <li><b>Step 1</b><div><h3>IT student</h3><p>Studying HNDIT and building a base in programming, databases and web technologies.</p></div><em>Now</em></li>
+    <li><b>Step 2</b><div><h3>Learning by building</h3><p>Turning what I learn into projects and improving with each one.</p></div><em>Ongoing</em></li>
+    <li><b>Step 3</b><div><h3>Software Engineer</h3><p>Becoming a professional who keeps learning.</p></div><em>The goal</em></li>
+  </ol>
+</section>
+
+<section id="contact">
+  <div class="launch"><i></i><i></i><p>/ Let's<br>build<br>something</p></div>
+  <div class="pad contact">
+    <div>
+      <h2>Contact</h2>
+      <p>Have a question or an opportunity? Send me a message.</p>
+      <p><a class="mail" href="mailto:sudhagaransudharshan@gmail.com">sudhagaransudharshan@gmail.com</a></p>
+      <ul id="social"></ul>
+    </div>
+    <form id="form">
+      <label>Name <input name="name" required autocomplete="name"></label>
+      <label>Email <input name="email" type="email" required autocomplete="email"></label>
+      <label>Subject <input name="subject" required></label>
+      <label>Message <textarea name="message" rows="4" required></textarea></label>
+      <button class="btn">Send message</button>
+      <p id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="pad"><span>© <span class="yn"></span> Sudharshan</span><a href="#home">Back to top</a></footer>
+<a id="top" href="#home" aria-label="Back to top">↑</a>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
